@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "question": "What is a fighter jet?",
+    "answer": "A fighter jet is a high-speed military aircraft designed primarily for air-to-air combat. It is built for speed, agility, and firepower, equipped with weapons like missiles and cannons to destroy enemy aircraft and ground targets.",
+    "category": "basics"
+  },
+  {
+    "id": 2,
+    "question": "What is the fastest fighter jet in the world?",
+    "answer": "The fastest fighter jet ever built is the SR-71 Blackbird with a top speed of Mach 3.3 (3,500 km/h). Among active jets, the MiG-25 Foxbat reaches Mach 3.2. The F-22 Raptor and Su-57 are among the fastest modern operational jets at around Mach 2.",
+    "category": "speed"
+  },
+  {
+    "id": 3,
+    "question": "What does Mach number mean for fighter jets?",
+    "answer": "Mach number is the ratio of an aircraft's speed to the speed of sound (343 m/s or 1235 km/h). Mach 1 = speed of sound. Mach 2 = twice the speed of sound (~2470 km/h). Most modern fighter jets fly between Mach 1.5 and Mach 2.5.",
+    "category": "basics"
+  },
+  {
+    "id": 4,
+    "question": "What is a 5th generation fighter jet?",
+    "answer": "5th generation fighter jets are the most advanced combat aircraft featuring stealth technology, supercruise (supersonic flight without afterburner), advanced avionics, sensor fusion, and high maneuverability. Examples include F-22 Raptor, F-35 Lightning II, Su-57, J-20, and Tejas Mk2 (upcoming).",
+    "category": "generations"
+  },
+  {
+    "id": 5,
+    "question": "What is the best fighter jet in the world currently?",
+    "answer": "The F-22 Raptor (USA) is widely considered the best air superiority fighter jet. The F-35 Lightning II excels in multi-role operations. Russia's Su-57 and China's J-20 are strong competitors. India's Tejas and Rafale are also highly rated modern jets.",
+    "category": "comparison"
+  },
+  {
+    "id": 6,
+    "question": "What weapons do fighter jets carry?",
+    "answer": "Fighter jets carry a variety of weapons including: Air-to-air missiles (AIM-120 AMRAAM, R-77), Air-to-ground missiles (AGM-65 Maverick), Bombs (guided and unguided), 20mm Vulcan cannons, Anti-ship missiles, and Nuclear-capable bombs on certain aircraft.",
+    "category": "weapons"
+  },
+  {
+    "id": 7,
+    "question": "What is stealth technology in fighter jets?",
+    "answer": "Stealth technology reduces a fighter jet's radar cross-section (RCS), making it nearly invisible to enemy radar. It uses special radar-absorbing materials, angular airframe shapes, internal weapon bays, and shielded engine inlets. The F-22 and F-35 are prime examples of stealth jets.",
+    "category": "technology"
+  },
+  {
+    "id": 8,
+    "question": "How high can fighter jets fly?",
+    "answer": "Most fighter jets have a service ceiling of 15,000 to 20,000 meters (50,000-65,000 feet). The MiG-25 holds the record at about 37,650 meters. The F-22 Raptor can fly above 19,800 meters (65,000 feet), well above commercial airliners.",
+    "category": "performance"
+  },
+  {
+    "id": 9,
+    "question": "What is afterburner in a fighter jet?",
+    "answer": "An afterburner (reheat) injects extra fuel directly into the jet exhaust, dramatically increasing thrust for short bursts of extreme speed. It increases thrust by 50%, allowing jets to break the sound barrier and reach maximum speeds. However, it consumes fuel very rapidly.",
+    "category": "technology"
+  },
+  {
+    "id": 10,
+    "question": "What is the difference between F-22 and F-35?",
+    "answer": "F-22 Raptor is a pure air superiority fighter — fastest, most maneuverable, designed to dominate the sky. F-35 Lightning II is a multi-role stealth jet for air combat, ground attack, and reconnaissance. F-22 is better in dogfights; F-35 is more versatile and widely exported.",
+    "category": "comparison"
+  },
+  {
+    "id": 11,
+    "question": "What is India's fighter jet?",
+    "answer": "India operates several fighter jets: HAL Tejas (indigenous light combat aircraft), Rafale (French, 36 purchased), Su-30MKI (Russian, most in fleet), MiG-29, Mirage 2000, and Jaguar. India is also developing the AMCA (Advanced Medium Combat Aircraft) as a 5th gen jet.",
+    "category": "country"
+  },
+  {
+    "id": 12,
+    "question": "What is the range of a fighter jet?",
+    "answer": "Fighter jet range varies by type. F-22 Raptor: 2,960 km. Rafale: 3,700 km with tanks. Su-30MKI: 3,000 km. F-35A: 2,220 km. Range can be extended using aerial refueling, drop tanks, or conformal fuel tanks.",
+    "category": "performance"
+  },
+  {
+    "id": 13,
+    "question": "What is a dogfight in aviation?",
+    "answer": "A dogfight is close-range aerial combat between fighter jets where pilots try to outmaneuver each other to get behind the enemy and fire. Modern dogfights use missiles at beyond-visual-range (BVR), but close-range within-visual-range (WVR) combat still occurs.",
+    "category": "combat"
+  },
+  {
+    "id": 14,
+    "question": "How does a fighter pilot eject from the jet?",
+    "answer": "Fighter pilots use an ejection seat triggered by pulling handles between the legs or above the head. A rocket motor blasts the seat out of the cockpit within milliseconds. A parachute deploys automatically. Modern seats like Martin-Baker work at zero altitude and zero speed.",
+    "category": "safety"
+  },
+  {
+    "id": 15,
+    "question": "What is the cost of an F-35 fighter jet?",
+    "answer": "The F-35A costs approximately $80-100 million USD per unit. The F-35B (STOVL) costs about $120 million and F-35C (carrier) around $110 million. The F-22 Raptor cost about $150 million each. Rafale costs around $100 million per jet.",
+    "category": "cost"
+  },
+  {
+    "id": 16,
+    "question": "What is supercruise in fighter jets?",
+    "answer": "Supercruise is the ability to fly at sustained supersonic speeds (above Mach 1) without using the fuel-guzzling afterburner. The F-22 Raptor can supercruise at Mach 1.8. This gives a tactical advantage as the jet can travel fast while saving fuel.",
+    "category": "technology"
+  },
+  {
+    "id": 17,
+    "question": "How many fighter jets does USA have?",
+    "answer": "The USA has the world's largest and most advanced fighter fleet with approximately 2,000+ active fighter jets including F-22 Raptors, F-35s, F-15s, F-16s, and F/A-18 Super Hornets across the Air Force, Navy, and Marine Corps.",
+    "category": "country"
+  },
+  {
+    "id": 18,
+    "question": "What is the role of a fighter jet pilot?",
+    "answer": "A fighter jet pilot's roles include air superiority (shooting down enemy jets), close air support (helping ground troops), deep strike missions (bombing targets), reconnaissance, interception of enemy aircraft, and nuclear deterrence missions.",
+    "category": "basics"
+  },
+  {
+    "id": 19,
+    "question": "What is BVR combat in fighter jets?",
+    "answer": "BVR (Beyond Visual Range) combat means engaging enemy aircraft from distances beyond 37 km using radar-guided missiles like AMRAAM or R-77. The pilot never sees the enemy jet visually — everything is done through radar, sensors, and avionics.",
+    "category": "combat"
+  },
+  {
+    "id": 20,
+    "question": "What is the thrust-to-weight ratio of fighter jets?",
+    "answer": "Thrust-to-weight ratio (TWR) determines how quickly a jet can climb and accelerate. F-22: TWR 1.08, Su-57: TWR 1.19, Eurofighter Typhoon: TWR 1.07. A TWR above 1.0 means the jet can fly vertically straight up. Higher TWR = better combat performance.",
+    "category": "performance"
+  },
+  {
+    "id": 21,
+    "question": "What is the Rafale fighter jet?",
+    "answer": "Rafale is a French twin-engine multi-role fighter jet made by Dassault Aviation. It can perform air defense, ground attack, nuclear strike, and reconnaissance missions. India purchased 36 Rafales in 2016. It has a top speed of Mach 1.8 and is armed with MICA and Meteor missiles.",
+    "category": "specific jets"
+  },
+  {
+    "id": 22,
+    "question": "How do fighter jets refuel in air?",
+    "answer": "Aerial refueling extends fighter jet range massively. Two methods: Probe-and-drogue (a probe on the jet connects to a basket from tanker aircraft) and Flying boom (a rigid boom from tanker connects to a receptacle on the jet). USAF uses boom; NATO uses probe-drogue.",
+    "category": "technology"
+  },
+  {
+    "id": 23,
+    "question": "What is the difference between 4th and 5th generation jets?",
+    "answer": "4th gen jets (F-16, Su-30, Rafale, Gripen) have advanced avionics and fly-by-wire but no stealth. 4.5 gen adds AESA radar and partial stealth. 5th gen (F-22, F-35, Su-57, J-20) adds full stealth, sensor fusion, supercruise, and all-aspect low observability.",
+    "category": "generations"
+  },
+  {
+    "id": 24,
+    "question": "What is an AESA radar in fighter jets?",
+    "answer": "AESA (Active Electronically Scanned Array) radar is the most advanced fighter jet radar. It can track hundreds of targets simultaneously, is extremely hard to jam, can function as an electronic warfare tool, and provides very precise targeting. F-22, F-35, Rafale, and Tejas MkII all have AESA radar.",
+    "category": "technology"
+  },
+  {
+    "id": 25,
+    "question": "What is the Su-30 MKI fighter jet?",
+    "answer": "Su-30 MKI is a twin-engine supermaneuverable multirole air superiority fighter jointly developed by Russia's Sukhoi and India's HAL. It has thrust vectoring engines for extreme maneuverability, range of 3,000 km, and can carry BrahMos cruise missiles. India operates 260+ Su-30 MKIs.",
+    "category": "specific jets"
+  },
+  {
+    "id": 26,
+    "question": "Can fighter jets fly at night?",
+    "answer": "Yes! Modern fighter jets are fully capable of night operations using Night Vision Goggles (NVG), Forward Looking Infrared (FLIR) pods, Infrared Search and Track (IRST) systems, and advanced HUD displays. Most combat missions today are conducted at night for stealth advantage.",
+    "category": "capabilities"
+  },
+  {
+    "id": 27,
+    "question": "What is thrust vectoring in fighter jets?",
+    "answer": "Thrust vectoring allows the jet engine nozzle to rotate and direct exhaust in different directions, giving the pilot extreme maneuverability beyond what aerodynamic surfaces allow. This enables cobra maneuvers, Kulbit (360° loop), and very tight turns. Su-30MKI, Su-57, and F-22 have thrust vectoring.",
+    "category": "technology"
+  },
+  {
+    "id": 28,
+    "question": "How long does it take to become a fighter pilot?",
+    "answer": "Becoming a fighter pilot typically takes 5-8 years: 4 years of military academy/NDA, 1 year basic flying training, 1 year advanced jet training, and 1-2 years of operational conversion onto the specific fighter jet. Pilots need exceptional physical fitness, vision, and mental aptitude.",
+    "category": "pilot"
+  },
+  {
+    "id": 29,
+    "question": "What G-forces do fighter pilots experience?",
+    "answer": "Fighter pilots regularly experience 7-9G in combat maneuvers (9G means body weighs 9x normal). At 9G, blood drains from the brain causing blackout. Pilots wear G-suits that compress legs/abdomen to prevent this. The F-22 can sustain 9G continuously during combat turns.",
+    "category": "pilot"
+  },
+  {
+    "id": 30,
+    "question": "What is the future of fighter jets — will drones replace them?",
+    "answer": "The future is Loyal Wingman concept — manned jets like F-35 will command unmanned combat drones (UCAV) as teammates. 6th generation jets (NGAD, Tempest, FCAS) are in development with AI co-pilots, directed energy weapons (lasers), and hypersonic missiles. Fully autonomous fighter drones are still decades away.",
+    "category": "future"
+  }
+]
